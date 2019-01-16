@@ -26,7 +26,7 @@ ssh teamN@HOSTNAME
 ```
 Where teamN is team1, team2, etc. and HOSTNAME is the name of your computer (roomba, unimate, silverarm, etc.)
 
-If you are not on CSE-Local or are working from home, run:
+If you are not on the University of Washington network or are working from home, run:
 ```
 ssh teamN@HOSTNAME.cs.washington.edu
 ```
@@ -46,7 +46,7 @@ You can use tools like [tmux](https://github.com/hcrlab/wiki/blob/master/develop
 Note that using SSH, you will not be able to access any GUIs.
 
 ## TeamViewer
-You may install TeamViewer, which is remote desktop software that allows you to see GUIs and control the course computers.
+You may install [TeamViewer v13.2](https://www.teamviewer.com/en/download/previous-versions/), which is remote desktop software that allows you to see GUIs and control the course computers. The latest version (v14) isn't compatible with Ubuntu 14.04.
 
 ## Virtual machines
 You can install Ubuntu 14.04 on a virtual machine, such as VirtualBox or VMWare.
