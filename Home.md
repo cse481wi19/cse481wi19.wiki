@@ -1,9 +1,9 @@
 Welcome to the CSE 481C! A list of labs for the class is below.
 
-## Week 2
+## Week 2 (01/14 - 01/18)
 - [[Getting set up]]
 
-## Week 3
+## Week 3 (01/22 - 01/25)
 Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
 
 - [[Lab 0: Introduction and ROS tutorials]]
@@ -17,7 +17,7 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 - [[Lab 8: Reading joint states]]
 - [[Lab 9: Robot web applications]]
 - [[Lab 10: Robot web interfaces]]
-
+<!--
 ## Week 4
 Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
 - [[Lab 11: Visualizations in ROS with RViz]]
@@ -56,7 +56,7 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 - [[Lab 34: Object recognition]]
 - CoMotion Makerspace tutorial
 - You can find meshes for the robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`).
-
+-->
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
 - [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
