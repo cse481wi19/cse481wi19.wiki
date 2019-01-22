@@ -1,5 +1,7 @@
-The Fetch Research Edition manual can be found at http://docs.fetchrobotics.com/.
+**Fetch:** The Fetch Research Edition manual can be found at http://docs.fetchrobotics.com/.
 All of its content is worth reading, but we are particularly interested in the [API overview](http://docs.fetchrobotics.com/api_overview.html).
+
+**Kuri:** For this lab, the way to control Kuri is *identical* to Fetch, so feel free to use the Fetch API.
 
 # Read the **Base Interface** section
 Read the **Base Interface** section, then answer these questions:
