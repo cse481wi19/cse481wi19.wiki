@@ -13,8 +13,8 @@ The starter code partially implements keyboard teleop for the Fetch, in `applica
 If you try running it, you will get lots of `Not implemented` errors:
 ```rosrun applications keyboard_teleop.py```
 
-You will implement most of the robot's functionality in the `fetch_api` package.
-Implement the base movement by editing `fetch_api/src/fetch_api/base.py`.
+You will implement most of the robot's functionality in the `robot_api` package.
+Implement the base movement by editing `robot_api/src/robot_api/base.py`.
 Note that the teleop app already reads keyboard input in an infinite loop and calls the `move` method inside the loop.
 As a result, you only need to write code to publish the appropriate velocity command.
 The solution should only be few lines of code.
