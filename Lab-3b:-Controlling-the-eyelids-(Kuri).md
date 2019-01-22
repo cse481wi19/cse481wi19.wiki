@@ -1,60 +1,47 @@
-# This Tutorial Work In Progress
+The robot's torso can rise 0.4 meters.
 
 # actionlib
-To control the gripper (and most other interfaces of the robot), you will need to be familiar with [actionlib](http://wiki.ros.org/actionlib) and the [actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials).
+As in Lab 4, you must be familiar with [actionlib](http://wiki.ros.org/actionlib) and the [actionlib](http://wiki.ros.org/actionlib/Tutorials) tutorials before starting.
 
-Do the actionlib beginner tutorials if you have not already.
+# Trajectories
+If you read the Fetch docs on the [arm and torso](http://docs.fetchrobotics.com/api_overview.html#arm-and-torso), you will see that to control the torso, you must send a *trajectory* as opposed to a position to lift the torso to.
 
-# Gripper interface
-Go to the [Fetch docs](http://docs.fetchrobotics.com/index.html) and click on *API Overview* -> *Gripper Interface*.
-The robot runs an actionlib server to control the gripper, so you will need to write an actionlib client to send open/close commands.
+A trajectory is simply a list of (position, time) pairs, which specifies a motion with multiple in-between points.
+A trajectory can also specify the desired velocity and acceleration at each point of time, which can result in smoother motions.
+Generally, the robot's controllers will automatically interpolate trajectories for you, so you only need to send the endpoint.
+This works well for the torso, but may not work well for complicated mechanisms like arms.
 
-If you look at the [GripperCommand](http://docs.ros.org/api/control_msgs/html/action/GripperCommand.html) action linked from the Fetch docs, you will see that the goal msg has just one field, `command`, which is confusingly of type `GripperCommand`.
-No, this is not a circular definition.
-`GripperCommand` is also the name of a *message* as well as an *action*.
-You can see what a GripperCommand message looks like by clicking on the `control_msgs` link in the GripperCommand action page:
-![image](https://cloud.githubusercontent.com/assets/1175286/24843019/7e718f40-1d53-11e7-9f9b-e48e1caefaa2.png)
+# Torso trajectories
+The [robot hardware overview](http://docs.fetchrobotics.com/robot_hardware.html#forces-and-torques) in the Fetch docs provides position, rotation, force, and velocity limits for all of the robot's joints.
+We can see that the torso's position limit is 0.4 m, and its velocity limit is 0.1 m/s.
+This means that from any given torso position, it should take no longer than 4 seconds to reach any other torso position at maximum velocity.
+However, to account for gradually speeding up and slowing down, as well as to avoid exceeding the velocity limit, let's assume that time is 5 seconds instead.
 
-From there, you can see a list of all the messages, services, and actions defined in the `control_msgs` package:
-![image](https://cloud.githubusercontent.com/assets/1175286/24843039/9d00c5ca-1d53-11e7-965f-8af6df0e53ae.png)
+As a result, all you have to do to control the torso is to send a trajectory with a single point: the end point.
+The end point will be the desired torso height, and the desired time to reach that height will be 5 seconds.
 
-Note that the name GripperCommand is used twice, once as an action and once as a message.
+# Write the torso class
+As in the previous labs, we have implemented a skeleton of a `Torso` class for you in `fetch_api/src/fetch_api/torso.py`.
+Implement the `set_height` method.
 
-So to create a goal, your code will look something like this:
-```py
-goal = control_msgs.msg.GripperCommandGoal()
-goal.command.position = CLOSED_POS
-goal.command.max_effort = max_effort
-```
-
-# Write the action client
-In the course repo, a skeleton of the gripper code has been written for you in `fetch_api/src/fetch_api/gripper.py`.
-Fill in the methods `open` and `close`.
+**Hints:**
+* What is the name of the action server to control just the torso?
+* What's the best way to find a message definition? Google. Just search for, e.g., "trajectory_msgs/JointTrajectory" and click on the first result. Be sure, however, to change `kinetic` in the URL to `indigo`, as some message definitions change between ROS versions.
+* The `joint_names` field of a `JointTrajectory` msg is actually a list of strings. To control the torso, you only need to add one item to the list, since you are only controlling one joint.
+* You can find a list of joints in the Fetch docs in the [hardware overview](http://docs.fetchrobotics.com/robot_hardware.html#joint-limits-and-types) section. Which joint corresponds to the torso?
+* If, in a msg definition, you see something like `JointTrajectoryPoint`, that means that `JointTrajectoryPoint` is in the same package as the msg you are looking at (i.e., its full name is `trajectory_msgs/JointTrajectoryPoint`).
+* Notice that JointTrajectoryPoint allows you to specify positions, velocities, accelerations, and efforts. You only need to specify a position in this case.
+* The `positions` field of JointTrajectoryPoint is a list of floats. The values of the list correspond to the list of joints. Since we are only controlling one joint, this list only needs to have one value in it.
+* Set the `time_from_start` to 5 seconds. A `duration` type in a ROS msg corresponds to `rospy.Duration` in Python (see the [msg documentation](http://wiki.ros.org/msg#Message_Description_Specification)).
+* As discussed earlier, our "trajectory" only has one JointTrajectoryPoint: the end point.
 
 # Finish the demo
-The course repo contains a partially implemented file you can use to test your code in `applications/scripts/gripper_demo.py`.
-Fill out the sections that simply print "Not implemented."
+As in the gripper lab, we have partially implemented a demo file for you.
+However, this time you must import the right module, instantiate the Torso object, and call its `set_height` method.
 
-If you run the demo with:
+You should now be able to run the following and see the robot's torso move up and down:
 ```
-rosrun applications gripper_demo.py
-```
-
-You should see the error:
-```
-[rosrun] Couldn't find executable named gripper_demo.py below /home/teamN/catkin_ws/src/cse481c/applications
-[rosrun] Found the following, but they're either not files,
-[rosrun] or not executable:
-[rosrun]   /home/teamN/catkin_ws/src/cse481c/applications/scripts/gripper_demo.py
-```
-
-Any ROS Python file with a main function should be marked executable:
-```
-chmod +x gripper_demo.py
-```
-
-Now you should be able to run the demo, and see the robot's gripper open and close in the simulator:
-```
-rosrun applications gripper_demo.py close
-rosrun applications gripper_demo.py open
+rosrun applications torso_demo.py 0.1
+rosrun applications torso_demo.py 0.4
+rosrun applications torso_demo.py 0.0
 ```
