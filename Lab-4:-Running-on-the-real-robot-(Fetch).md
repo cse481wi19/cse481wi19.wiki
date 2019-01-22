@@ -1,4 +1,4 @@
-Because the entire class is sharing one robot, each team will work with the Fetch simulator as much as possible.
+Because the entire class is sharing one Fetch, each team will work with the simulator as much as possible.
 However, some things need to be tested in physical reality.
 In this lab, we will test whether you are correct passing in the `max_effort` argument to the gripper controller.
 
