@@ -56,7 +56,6 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 - [[Lab 34: Object recognition]]
 - CoMotion Makerspace tutorial
 - You can find meshes for the robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`).
--->
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
 - [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
@@ -65,3 +64,4 @@ Please let the course staff know if there's a tutorial you'd like to see!
 - [[Tutorial: MoveIt RViz plugin]]
 - [[Tutorial: Straight line arm motion]]
 - [[Tutorial: Robot sound and speech]]
+-->
