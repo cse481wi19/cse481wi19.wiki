@@ -8,8 +8,9 @@ Welcome to the CSE 481C! A list of labs for the class is below.
 Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
 
 - [[Lab 1: Starting ROS and the simulator and getting the starter code (both)]]
-- [[Lab 2: Controlling the base]]
-- [[Lab 3: Controlling the gripper]]
+- [[Lab 2: Controlling the base (both)]]
+- [[Lab 3: Controlling the gripper (Fetch)]]
+- [[Lab 3b: Controlling the eyelids (Kuri)]]
 - [[Lab 4: Running on the real robot]]
 - [[Lab 5: Controlling the torso]]
 - [[Lab 6: Controlling the head]]
