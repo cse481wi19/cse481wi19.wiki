@@ -3,26 +3,6 @@
 roscore
 ```
 
-# Start the simulator
-
-Fetch 
-
-```
-roslaunch fetch_gazebo playground.launch
-```
-
-Kuri
-```
-roslaunch kuri_gazebo fetch_gazebo.launch
-```
-
-The very first time you run the simulator on a new computer, it will take some time to start up.
-If it doesn't appear to work after a minute or so, shut down the simulator with Ctrl-C and restart it.
-It may take several tries.
-
-You should see the following:
-![image](https://cloud.githubusercontent.com/assets/1175286/24824318/18f2ebdc-1bbe-11e7-92aa-daf69c40bc35.png)
-
 # Get the starter code
 ## Generate SSH keys
 Generate a new SSH key pair if you don't already have one.
@@ -80,6 +60,27 @@ You should see:
 ```
 /hello_world main:8: Hello world!
 ```
+
+# Start the simulator
+
+Fetch 
+
+```
+roslaunch fetch_gazebo playground.launch
+```
+
+Kuri
+```
+roslaunch kuri_gazebo fetch_gazebo.launch
+```
+
+The very first time you run the simulator on a new computer, it will take some time to start up.
+If it doesn't appear to work after a minute or so, shut down the simulator with Ctrl-C and restart it.
+It may take several tries.
+
+You should see the following:
+![image](https://cloud.githubusercontent.com/assets/1175286/24824318/18f2ebdc-1bbe-11e7-92aa-daf69c40bc35.png)
+
 
 # Save the starter code to your team's repository
 You should have received an invitation to join the CSE 481C Github organization: https://github.com/cse481wi19.
