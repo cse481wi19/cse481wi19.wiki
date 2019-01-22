@@ -26,7 +26,7 @@ goal.command.max_effort = max_effort
 ```
 
 # Write the action client
-In the course repo, a skeleton of the gripper code has been written for you in `fetch_api/src/fetch_api/gripper.py`.
+In the course repo, a skeleton of the gripper code has been written for you in `robot_api/src/robot_api/gripper.py`.
 Fill in the methods `open` and `close`.
 
 # Finish the demo
