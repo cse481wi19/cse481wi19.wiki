@@ -44,8 +44,8 @@ catkin build
 ## Download the course starter code
 ```
 cd ~/catkin_ws/src
-git clone git@github.com:cse481wi18/cse481c.git
-cd cse481c
+git clone git@github.com:cse481wi19/cse481wi19.git
+cd cse481wi19
 ```
 
 Build your workspace:
@@ -74,7 +74,7 @@ You should see:
 ```
 
 # Save the starter code to your team's repository
-You should have received an invitation to join the CSE 481C Github organization: https://github.com/cse481wi18.
+You should have received an invitation to join the CSE 481C Github organization: https://github.com/cse481wi19.
 
 You should keep your code and data backed up to the cloud, since our course computers have had some issues in the past.
 Your team will back up your code to Github as part of the CSE 481C Github organization.
@@ -87,6 +87,6 @@ git push -u origin indigo-devel
 ```
 
 Do this now.
-Verify that your code has been pushed by visiting https://github.com/cse481wi18/teamNUMBER.
+Verify that your code has been pushed by visiting https://github.com/cse481wi19/teamNUMBER.
 If you do not see your code, switch to the `indigo-devel` branch.
 If possible, change default branch from `master` to `indigo-devel` and delete the `master` branch.
