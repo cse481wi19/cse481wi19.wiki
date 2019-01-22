@@ -11,7 +11,7 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 - [[Lab 2: Controlling the base (both)]]
 - [[Lab 3: Controlling the gripper (Fetch)]]
 - [[Lab 3b: Controlling the eyelids (Kuri)]]
-- [[Lab 4: Running on the real robot]]
+- [[Lab 4: Running on the real robot (Fetch)]]
 - [[Lab 5: Controlling the torso]]
 - [[Lab 6: Controlling the head]]
 - [[Lab 7: Controlling the arm]]
