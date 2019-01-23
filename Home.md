@@ -19,7 +19,7 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 - [[Lab 7: Controlling the arm (Fetch)]]
 - [[Lab 8: Reading joint states (both)]]
 - [[Lab 9: Robot web applications (both)]]
-- [[Lab 10: Robot web interfaces]]
+- [[Lab 10: Robot web interfaces (both)]]
 <!--
 ## Week 4
 Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
