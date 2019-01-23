@@ -38,7 +38,7 @@ joints.values()  # Returns the joint values stored in the object, in the same or
 
 # Implement arm movement
 We have implemented a demo file for you in `applications/scripts/arm_demo.py`.
-You only need to implement the missing code in `fetch_api/src/fetch_api/arm.py`.
+You only need to implement the missing code in `robot_api/src/robot_api/arm.py`.
 Make your trajectories take 5 seconds each.
 
 # Test in simulation
