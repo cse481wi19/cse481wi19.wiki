@@ -120,7 +120,7 @@ Now create the following demo file:
 ```py
 #! /usr/bin/env python                                                                                 
                                                                                                        
-import fetch_api                                                                                       
+import robot_api                                                                                       
 from joint_state_reader import JointStateReader
 import rospy                  
                               
@@ -138,7 +138,10 @@ def main():
     argv = rospy.myargv()                                                                              
     reader = JointStateReader()
     rospy.sleep(0.5)
-    names = fetch_api.ArmJoints.names()
+    # Fetch Only
+    # names = robot_api.ArmJoints.names()
+    # Kuri: Browse joints and initialize your own names list
+    # names = []
     arm_vals = reader.get_joints(names)
     for k, v in zip(names, arm_vals):
         print '{}\t{}'.format(k, v)
@@ -148,7 +151,7 @@ if __name__ == '__main__':
     main()
 ```
 
-Now, running the demo should produce the following:
+Now, running the demo should produce the following (for Fetch):
 ```
 rosrun applications joint_reader_demo.py
 
