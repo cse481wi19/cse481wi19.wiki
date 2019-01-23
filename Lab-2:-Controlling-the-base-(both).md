@@ -10,6 +10,13 @@ Read the **Base Interface** section, then answer these questions:
 1. How do you look up the fields of the message type?
 1. You can publish messages to one of two topics. Which one is better to publish to?
 
+# Note
+
+In ROS, topics can be re-mapped to different names. Remember that you can see a list of ROS topics by running:
+```rostopic list```
+
+**Kuri:** If the topic doesn't exactly match the Fetch documentation, look at the topic list to see which existing topic is most likely to match.
+
 # Keyboard teleop
 The starter code partially implements keyboard teleop for the Fetch, in `applications/scripts/keyboard_teleop.py`.
 If you try running it, you will get lots of `Not implemented` errors:
