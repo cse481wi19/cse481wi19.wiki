@@ -18,7 +18,7 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 - [[Lab 6b: Controlling the head (Kuri)]]
 - [[Lab 7: Controlling the arm (Fetch)]]
 - [[Lab 8: Reading joint states (both)]]
-- [[Lab 9: Robot web applications]]
+- [[Lab 9: Robot web applications (both)]]
 - [[Lab 10: Robot web interfaces]]
 <!--
 ## Week 4
