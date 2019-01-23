@@ -5,7 +5,7 @@ Welcome to the CSE 481C! A list of labs for the class is below.
 - [[Lab 0: Introduction and ROS tutorials]]
 
 ## Week 3 (01/22 - 01/25)
-Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first).
+Note: After Lab 4, it is possible for one or two members of your team to split off and go straight to Lab 10 (read over Lab 9 first). Labs 3 and 7 are only applicable for Fetch. Users of Kuri are encouraged to read them, but they are not required.
 
 - [[Lab 1: Starting ROS and the simulator and getting the starter code (both)]]
 - [[Lab 2: Controlling the base (both)]]
