@@ -71,7 +71,7 @@ roslaunch fetch_gazebo playground.launch
 
 Kuri
 ```
-roslaunch kuri_gazebo fetch_gazebo.launch
+roslaunch kuri_gazebo kuri_gazebo.launch
 ```
 
 The very first time you run the simulator on a new computer, it will take some time to start up.
