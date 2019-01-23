@@ -46,12 +46,12 @@ This should give you an idea of how to implement the rest of the interface for y
 Create the package `web_teleop`:
 ```
 cd ~/catkin_ws/src/cse481c
-catkin create pkg web_teleop --catkin-deps fetch_api joint_state_reader roscpp rospy
+catkin create pkg web_teleop --catkin-deps robot_api joint_state_reader roscpp rospy
 catkin build
 source ~/.bashrc
 ```
 
-Note that we are depending on the `fetch_api` and `joint_state_reader` that we implemented in previous labs.
+Note that we are depending on the `robot_api` and `joint_state_reader` that we implemented in previous labs.
 
 # Implement the backend
 The rest of this lab will focus on implementing the backend.
@@ -114,7 +114,7 @@ if __name__ == '__main__':
 Note that once you figure out how to write this, you can easily extend this to get the values of other joints.
 
 ## 2. Set the torso height
-To set the torso height, we will wrap our `fetch_api` code and provide a service to raise the torso.
+To set the torso height, we will wrap our `robot_api` code and provide a service to raise the torso.
 
 First, create a `SetTorso.srv` file:
 ```
@@ -188,7 +188,7 @@ Here is some starter code for you:
 ```py
 #!/usr/bin/env python
 
-import fetch_api
+import robot_api
 import rospy
 from web_teleop.srv import SetTorso, SetTorsoResponse
 
@@ -202,7 +202,7 @@ def wait_for_time():
 
 class ActuatorServer(object):
     def __init__(self):
-        self._torso = fetch_api.Torso()
+        self._torso = robot_api.Torso()
 
     def handle_set_torso(self, request):
         # TODO: move the torso to the requested height
