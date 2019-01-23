@@ -21,7 +21,7 @@ As a result, all you have to do to control the torso is to send a trajectory wit
 The end point will be the desired torso height, and the desired time to reach that height will be 5 seconds.
 
 # Write the torso class
-As in the previous labs, we have implemented a skeleton of a `Torso` class for you in `fetch_api/src/fetch_api/torso.py`.
+As in the previous labs, we have implemented a skeleton of a `Torso` class for you in `robot_api/src/robot_api/torso.py`.
 Implement the `set_height` method.
 
 **Hints:**
