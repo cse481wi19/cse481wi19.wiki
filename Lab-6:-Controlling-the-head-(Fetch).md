@@ -74,26 +74,26 @@ if __name__ == '__main__':
 
 As usual, you will need to complete the implementation.
 
-## What's the difference between `applications` and `fetch_api`?
-Notice that our repo splits code into library code (`fetch_api`) and application code (`applications`).
+## What's the difference between `applications` and `robot_api`?
+Notice that our repo splits code into library code (`robot_api`) and application code (`applications`).
 A file like `head_demo.py` is an application because it has a `main` function.
 In general, we would like our applications to be small, and for them to mostly call out to library code.
 A common convention is to place Python application code in a folder named `scripts`, while modules are placed in `src`.
 
-## How do applications know about files in `fetch_api`?
-The demo file imports code from the `fetch_api` module.
+## How do applications know about files in `robot_api`?
+The demo file imports code from the `robot_api` module.
 Normally, in Python, when you import a module, it is pre-installed on the system, or the file by the same name is adjacent to the current file.
-So how do our demo files know where `fetch_api` is, when there is no `fetch_api.py` adjacent to our demo files?
+So how do our demo files know where `robot_api` is, when there is no `robot_api.py` adjacent to our demo files?
 This is something that catkin handles.
 Our course repo already configures catkin properly, but in the future, we will show you how to configure catkin in this way.
 
-## How do I extend `fetch_api`?
-The `fetch_api` module is defined in `fetch_api/src/fetch_api`.
-The actual content of the `fetch_api` module is explicitly listed in `fetch_api/src/fetch_api/__init__.py`.
-For a class like `Head` to be part of the `fetch_api` module, we must import it in `__init__.py`.
+## How do I extend `robot_api`?
+The `robot_api` module is defined in `robot_api/src/robot_api`.
+The actual content of the `robot_api` module is explicitly listed in `robot_api/src/robot_api/__init__.py`.
+For a class like `Head` to be part of the `robot_api` module, we must import it in `__init__.py`.
 
 # Implement head movement
-Add the following starter code to `fetch_api/src/fetch_api/head.py`:
+Add the following starter code to `robot_api/src/robot_api/head.py`:
 ```py
 #!/usr/bin/env python
 
@@ -118,7 +118,7 @@ class Head(object):
         head.pan_tilt(pan, tilt) # In radians
 
     For example:
-        head = fetch_api.Head()
+        head = robot_api.Head()
         head.look_at('base_link', 1, 0, 0.3)
         head.pan_tilt(0, math.pi/4)
     """
@@ -172,7 +172,7 @@ class Head(object):
 **Implementation hints:**
 * It is common to find "Stamped" messages in ROS. This means that the message includes a field of type `std_msgs/Header`. This is where you specify the `frame_id`: in the `header`.
 
-Now, add the `Head` class to the `fetch_api` module by editing `fetch_api/src/fetch_api/__init__.py` and adding the following:
+Now, add the `Head` class to the `robot_api` module by editing `robot_api/src/robot_api/__init__.py` and adding the following:
 ```
 from .head import Head
 ```
