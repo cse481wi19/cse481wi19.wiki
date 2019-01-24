@@ -52,11 +52,11 @@ setrobot sim
 How do we change the colors of the LEDs? We'll do some sleuthing on the robot to find out.
 Point your environment at Kuri using the `setrobot` utility, then start poking around with
 
-    `rostopic list`
+    rostopic list
 
 See anything promising? Try filtering things with `grep`
 
-    `rostopic list | grep "something"` 
+    rostopic list | grep "something"
 
 You can then use `rostopic info /topic_name` to see what the message type is.
 
