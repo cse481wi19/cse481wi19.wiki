@@ -184,7 +184,7 @@ Create a node called `actuators_node.py`:
 ```
 cd web_teleop
 touch nodes/actuators_node.py
-chmod +x nodes/actuators_nodes.py
+chmod +x nodes/actuators_node.py
 ```
 
 Here is some starter code for you:
