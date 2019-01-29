@@ -108,7 +108,7 @@ You can use this demo, which you should place in `applications/scripts/base_demo
 #! /usr/bin/env python
 
 import math
-import fetch_api
+import robot_api
 import rospy
 
 
@@ -134,7 +134,7 @@ def main():
     command = argv[1]
     value = float(argv[2])                                                                    
     
-    base = fetch_api.Base()
+    base = robot_api.Base()
     if command == 'move':                                                                     
         base.go_forward(value)
     elif command == 'rotate':                                                                 
