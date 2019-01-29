@@ -22,7 +22,7 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 - [[Lab 10: Robot web interfaces (both)]]
 
 ## Week 4
-Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently.
+Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should work on both robots, though Kuri updates are incoming.
 - [[Lab 11: Visualizations in ROS with RViz]]
 - [[Lab 12: Creating Custom Visualizations in RViz using Markers]]
 - [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]]
