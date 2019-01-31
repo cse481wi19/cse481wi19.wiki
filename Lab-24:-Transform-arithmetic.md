@@ -1,4 +1,4 @@
-In [Lab 14](https://github.com/cse481wi18/cse481wi18/wiki/Lab-14%3A-Odometry-and-rotations), we discussed how to interpret rotations.
+In [Lab 14](https://github.com/cse481wi19/cse481wi19/wiki/Lab-14%3A-Odometry-and-rotations), we discussed how to interpret rotations.
 This lab will expand on that and explain *transformations*, which combine rotation and translation.
 This will be useful for computing pre-grasp poses and other waypoints.
 
