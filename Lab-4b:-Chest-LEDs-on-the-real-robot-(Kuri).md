@@ -11,14 +11,20 @@ the some usage highlights. You may need to refer to it
 [Usage highlights](https://github.com/hcrlab/wiki/wiki/Robots:-Kuri:-Usage)
 
 # Robot etiquette
+
+* Claim the robot by lifting it and moving it near your lab machine
+* Do not use the robot for more than 90 minutes at a time
+* Do not leave your code running on the robot when you are not using it
+* Put the robot on the charger when you're done
+
 There are six teams and one robot, so you must be courteous and try to use the simulator as much as possible.
 You must acquire confidence in your code before running on the robot, and you must have a short, focused plan for what you want to test on the real robot.
 As soon as you are done with the robot, you must allow others to use it as soon as possible.
 
 Some general ways to test your code without the real robot:
+
 * Save several camera images from the real robot and hallucinate them in simulation
 * Spawn relevant objects in Gazebo
-* Do not use the robot for more than 90 minutes at a time
 * Write [unit tests](http://wiki.ros.org/UnitTesting)
 * Manually inspect values of messages being published or goals being sent using `rostopic echo`
 
