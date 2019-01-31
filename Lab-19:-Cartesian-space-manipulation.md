@@ -1,4 +1,4 @@
-In [Lab 7](https://github.com/cse481wi18/cse481wi18/wiki/Lab-7%3A-Controlling-the-arm), we saw how to control the robot's arm by setting the joint angles of the arm.
+In [Lab 7](https://github.com/cse481wi19/cse481wi19/wiki/Lab-7%3A-Controlling-the-arm), we saw how to control the robot's arm by setting the joint angles of the arm.
 This is the API that the Fetch provides.
 However, it's easier to think about arm movements in terms of X/Y/Z position of the gripper (a.k.a., Cartesian space).
 
