@@ -23,26 +23,31 @@ Note: After Lab 4, it is possible for one or two members of your team to split o
 
 ## Week 4
 Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should work on both robots, though Kuri updates are incoming.
-- [[Lab 11: Visualizations in ROS with RViz]]
-- [[Lab 12: Creating Custom Visualizations in RViz using Markers]]
-- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]]
-- [[Lab 14: Odometry and rotations]]
-- [[Lab 15: Driving with odometry]]
-- [[Lab 16: Mapping and navigation]]
-- [[Lab 17: Sending navigation goals]]
-- [[Lab 18: Map annotation from a web interface]]
+- [[Lab 11: Visualizations in ROS with RViz]] (both)
+- [[Lab 12: Creating Custom Visualizations in RViz using Markers]] (both)
+- [[Lab 13: Creating Interactive Visualizations in RViz using InteractiveMarkers]] (both)
+- [[Lab 14: Odometry and rotations]] (both)
+- [[Lab 15: Driving with odometry]] (both)
+- [[Lab 16: Mapping and navigation]] (both)
+- [[Lab 17: Sending navigation goals]] (both)
+- [[Lab 18: Map annotation from a web interface]] (both)
+
+## Week 5
+- [[Lab 19: Cartesian space manipulation]] (Fetch)
+- [[Lab 20: Checking for reachability]] (Fetch)
+- [[Lab 21: Obstacle avoidance]] (Fetch)
+- [[Lab 22: Path constraints]] (Fetch)
+- [[Lab 23: TF]] (Fetch)
+- [[Lab 24: Transform arithmetic]] (Fetch)
+- [[Lab 25: Fast IK with IKFast]] (Fetch)
+- [[Lab 26: Advanced interactive markers, assignment 5 tips]] (Fetch)
+- [[Lab 19b: Face detection]] (Kuri)
+- [[Lab 20b: Servoing to a face]] (Kuri)
+- [[Lab 23b: TF]] (Kuri)
+- [[Lab 24b: Transform arithmetic]] (Kuri)
+- [[Lab 26b: Advanced interactive markers, assignment 5 tips]] (Kuri)
 
 <!--
-## Week 5
-- [[Lab 19: Cartesian space manipulation]]
-- [[Lab 20: Checking for reachability]]
-- [[Lab 21: Obstacle avoidance]]
-- [[Lab 22: Path constraints]]
-- [[Lab 23: TF]]
-- [[Lab 24: Transform arithmetic]]
-- [[Lab 25: Fast IK with IKFast]]
-- [[Lab 26: Advanced interactive markers, assignment 5 tips]]
-
 ## Week 6
 If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course).
 
