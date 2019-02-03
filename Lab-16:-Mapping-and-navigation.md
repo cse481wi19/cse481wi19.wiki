@@ -32,6 +32,10 @@ The common ROS navigation stack package for doing planning and obstacle avoidanc
 
 For Fetch navigation in particular, you can refer to the [Fetch docs navigation tutorial](http://docs.fetchrobotics.com/navigation.html).
 
+# Notes for Kuri
+
+Kuri uses a different set of launch files, so specific commands in this tutorial won't apply. In general however, Fetch and Kuri navigate in the same way, so if you understand all of the concepts explained here, you should be able to understand what's going on in `kuri_navigation`. There you'll find that we've already partially set up a mapping launch file for you to play with too. Consider creating a launch file to use gmapping in the simulator to stretch your skills.
+
 # Building a map
 Make sure that the Fetch simulator is running.
 Then run:
