@@ -43,8 +43,9 @@ Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should 
 - [[Lab 26: Advanced interactive markers, assignment 5 tips]] (Fetch)
 - [[Lab 19b: Face detection]] (Kuri)
 - [[Lab 20b: Servoing to a face]] (Kuri)
-- [[Lab 23b: TF]] (Kuri)
-- [[Lab 24b: Transform arithmetic]] (Kuri)
+- [[Lab 21b: TF]] (Kuri)
+- [[Lab 22b: Transform arithmetic]] (Kuri)
+- [[Lab 23b: Implementing look-at]] (Kuri)
 - [[Lab 26b: Advanced interactive markers, assignment 5 tips]] (Kuri)
 
 <!--
