@@ -46,8 +46,9 @@ Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should 
 - [[Lab 21b: TF]] (Kuri)
 - [[Lab 22b: Transform arithmetic]] (Kuri)
 - [[Lab 23b: Implementing look-at]] (Kuri)
-- [[Lab 24b: Expressing social cues]] (Kuri)
-- [[Lab 26b: Advanced interactive markers]] (Kuri)
+- [[Lab 24b: Look-at with interactive markers]] (Kuri)
+- [[Lab 25b: Look-at detected face]] (Kuri)
+- [[Lab 26b: Expressing social cues]] (Kuri)
 
 <!--
 ## Week 6
