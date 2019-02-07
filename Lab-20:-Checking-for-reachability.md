@@ -12,7 +12,7 @@ You can then use the motion planning approach to tell you whether the *first* po
 Once you are at the first pose, then you can run the motion planner again to tell you if the *second* pose is reachable, etc.
 
 # Check the plan
-Look at the documentation for [MoveItGoalBuilder](https://github.com/cse481wi18/cse481wi18/blob/indigo-devel/fetch_api/src/fetch_api/moveit_goal_builder.py).
+Look at the documentation for [MoveItGoalBuilder](https://github.com/cse481wi19/cse481wi19/blob/indigo-devel/robot_api/src/robot_api/moveit_goal_builder.py).
 You can see that it supports many possible arguments.
 Although we will not use all of these arguments, we will add support for many of these arguments now.
 
@@ -95,7 +95,7 @@ This tool will tell you whether the gripper can be moved to a certain pose, in t
 #! /usr/bin/env python
 
 from geometry_msgs.msg import PoseStamped
-import fetch_api
+import robot_api
 import rospy
 
 
@@ -120,7 +120,7 @@ def main():
         return
     command, x, y, z = argv[1], float(argv[2]), float(argv[3]), float(argv[4])
    
-    arm = fetch_api.Arm()
+    arm = robot_api.Arm()
     ps = PoseStamped()
     ps.header.frame_id = 'base_link'
     ps.pose.position.x = x
