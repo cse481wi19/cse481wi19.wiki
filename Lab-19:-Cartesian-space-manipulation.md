@@ -64,13 +64,13 @@ You write the action client yourself and send one of our generated goals.
 # Sending Cartesian goals for the gripper
 In this lab, we will get started with the very basics of MoveIt, following the [Fetch manipulation tutorial](http://docs.fetchrobotics.com/manipulation.html#simple-moveit-wave-example), but using our MoveIt interface.
 
-You can find our interface in the course repository in [fetch_api/src/fetch_api/moveit_goal_builder.py](https://github.com/cse481wi18/cse481wi18/blob/indigo-devel/fetch_api/src/fetch_api/moveit_goal_builder.py).
+You can find our interface in the course repository in [robot_api/src/robot_api/moveit_goal_builder.py](https://github.com/cse481wi19/cse481wi19/blob/indigo-devel/robot_api/src/robot_api/moveit_goal_builder.py).
 Copy this code to your own repository.
 You will also need to add  `from .moveit_goal_builder import MoveItGoalBuilder` to `__init__.py`.
 
 **Method signature**
 
-In `fetch_api/arm.py`, add a method to `Arm` called `move_to_pose`:
+In `robot_api/arm.py`, add a method to `Arm` called `move_to_pose`:
 ```py
 def move_to_pose(self, pose_stamped):
     """Moves the end-effector to a pose, using motion planning.
