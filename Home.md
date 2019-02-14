@@ -57,7 +57,7 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 
 - [[Lab 27: Our first cpp package]] (Fetch)
 - [[Lab 28: AR tags]] (Fetch)
-- [[Lab 29: Assignment 6 tips]] (Fetch)
+- [[Lab 29: Week 7 Assignment tips]] (Fetch)
 - [[Lab 30: Introduction to point cloud processing]] (Fetch)
 - [[Lab 31: Planar segmentation]] (Fetch)
 - [[Lab 32: Euclidean clustering]] (Fetch)
