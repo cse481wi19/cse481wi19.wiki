@@ -51,8 +51,9 @@ Roughly: Labs 11-13, 14-15, and 16-18 can be done concurrently. All labs should 
 - [[Lab 26b: Expressing social cues]] (Kuri)
 
 ## Week 7
-If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
 
+### Fetch
+If you are not familiar with C++, consider reading through the [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course) to help with this week's labs.
 Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both require the use of RViz and Gazebo.
 
 - [[Lab 27: Our first cpp package]] (Fetch)
@@ -62,6 +63,15 @@ Labs 27-29 and Labs 30-33 can be done semi-concurrently. However, they both requ
 - [[Lab 31: Planar segmentation]] (Fetch)
 - [[Lab 32: Euclidean clustering]] (Fetch)
 - [[Lab 33: Fitting bounding boxes]] (Fetch)
+
+### Kuri
+Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.
+
+- [[Lab 28b: AR tags]] (Kuri)
+- [[Lab 29b: Week 7 Assignment tips]] (Kuri)
+- [[Lab 30b: Introduction to speech processing]] (Kuri)
+- [[Lab 31b: Training a new grammar]] (Kuri)
+- [[Lab 32b: Dialog]] (Kuri)
 
 <!--
 
