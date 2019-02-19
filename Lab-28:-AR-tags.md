@@ -164,7 +164,7 @@ Rather than set all of the arguments on the command line, you should create a la
 The package provides a launch file to run on a PR2 robot.
 You can copy this launch file and edit it to configure `ar_track_alvar` to run on your computer for the simulated Fetch.
 ```
-roscp ar_track_alvar pr2_indiv.launch ~/catkin_ws/src/fetch_api/launch/ar_desktop.launch
+roscp ar_track_alvar pr2_indiv.launch ~/catkin_ws/src/robot_api/launch/ar_desktop.launch
 ```
 
 Edit the launch file and make the following changes:
@@ -178,7 +178,7 @@ Now, you can finally run the AR tracker on your pre-recorded data!
 Note that we need to set a different value of `cam_image_topic` so that the AR tag tracker will subscribe to our mock data instead of the simulated depth camera.
 
 ```
-roslaunch fetch_api ar_desktop.launch cam_image_topic:=mock_point_cloud
+roslaunch robot_api ar_desktop.launch cam_image_topic:=mock_point_cloud
 ```
 
 ## Visualize the output
@@ -209,7 +209,7 @@ Hints:
 #! /usr/bin/env python
 
 from geometry_msgs.msg import PoseStamped
-import fetch_api
+import robot_api
 import rospy
 
 
@@ -236,7 +236,7 @@ def main():
     start.pose.position.x = 0.5
     start.pose.position.y = 0.5
     start.pose.position.z = 0.75
-    arm = fetch_api.Arm()
+    arm = robot_api.Arm()
     arm.move_to_pose(start)
                                                                                
     reader = ArTagReader()
