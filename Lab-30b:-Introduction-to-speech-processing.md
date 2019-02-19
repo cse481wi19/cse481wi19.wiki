@@ -5,7 +5,7 @@ that there's still plenty of room for improvement.
 
 ## Methods
 
-Circa 2019, state of the art recognition methods are end-to-end trained neural networks. These models take
+Circa 2019, [state of the art recognition methods](https://doi.org/10.9790/9622-0703022024) are end-to-end trained neural networks. These models take
 raw audio data and attempt to predict a transcript. These models are primarily controlled by the large tech 
 companies who own the data necessary to train them. Practically, this means that access to state of the art
 recognition is mostly done over web APIs (stream audio to remote server, collect transcripts in response). If you could run a state of the art model locally, it might be a great computational expense without the right hardware.
