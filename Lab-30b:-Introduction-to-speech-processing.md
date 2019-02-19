@@ -15,7 +15,7 @@ dependent on a network connection. It's also not free.
 
 For this class, we'll use an implementation of an [HMM-based speech recognizer](https://en.wikipedia.org/wiki/Speech_recognition#Hidden_Markov_models), a comparatively old school approach. 
 
-Wikipedia can give you the gross outline, but for a detailed discussion, Chapter 2 of ["The Application of Hidden Markov Models to Automatic Speech Recognition"](https://mi.eng.cam.ac.uk/~mjfg/mjfg_NOW.pdf) is your friend. 
+It's not critical to understand how the model works in detail (you won't have to implement it, we'll use an existing package), but Wikipedia can give you the overview. If you're curious for details ["The Application of Hidden Markov Models to Automatic Speech Recognition"](https://mi.eng.cam.ac.uk/~mjfg/mjfg_NOW.pdf) covers the method in detail. 
 
 In general, this approach transforms audio into a sequence of feature vectors, then attempts to infer a sequence of labels for these vectors. In HMM/graphical model terms, these feature vectors constitute observations, and the word or phoneme constitute the hidden state that you would like to predict. Each word (or often each phoneme) in the recognizer's vocabulary has an acoustic model that describes the distribution of transitions between different sound feature vectors. These acoustic models are strung together to form a larger model of how sound progresses during speech. A language model, which describes the distribution of transitions between different words, is used on top of the acoustic model to inform the probability of a particular transcription. Inference in the model is done with the [Viterbi algorithm](https://en.wikipedia.org/wiki/Viterbi_algorithm).
 
