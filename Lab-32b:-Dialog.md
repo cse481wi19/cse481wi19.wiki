@@ -6,7 +6,7 @@ In order to create effective turn-taking interactions, you'll need to think abou
 
 ## Representing the interaction
 
-Hopefully you've come up with some representative interactions for your project. Try scripting out the "happy path" through an interaction, where the system and the user both operate exactly as you hope they will.
+Hopefully you've come up with some interactions for your project. Try scripting out the "happy path" through an interaction, where the system and the user both operate exactly as you hope they will.
 
 Test it out to see what issues come up. 
 
