@@ -42,8 +42,11 @@ to the confidence assigned
 Note that this testing is just with local audio from your development machine. Naturally, be ready to adjust 
 once your model runs on the actual robot's microphones!
 
-## Control Kuri with voice
+## Control Kuri with voice commands
 
 We aren't quite ready to put your model on the robot, but so that you can see a closed loop of voice interaction, modify the ros-pocketsphinx example to make Kuri respond in some way to utterances.
+
+If it's important that your robot be able to speak arbitrary utterances back, consider looking into a lightweight speech synthesis package like `espeak`. Otherwise, leverage your animations and the
+robot's built in sounds.
 
 
