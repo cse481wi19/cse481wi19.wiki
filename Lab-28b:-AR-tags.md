@@ -8,7 +8,7 @@ AR tags are easy to use, but requiring too many AR tags to be put in the environ
 We have distributed AR tags randomly to each group.
 Take turns with other teams to set up your markers on the shelf and record a point cloud.
 Feel free to stick one of the tags on the wall with blue tape.
-Also, leave one where you think the robot's arm could feasibly reach (this will be useful later).
+Also, leave one where Kuri can see it.
 
 Use RViz to make sure you can see all three, then run:
 ```
@@ -56,7 +56,7 @@ Now let's set up the `perception` Python module by creating `perception/src/perc
 from .mock_camera import MockCamera
 ```
 
-Create a `setup.py` for your module in `~/catkin_ws/src/cse481c/perception/setup.py`
+Create a `setup.py` for your module in `~/catkin_ws/src/cse481wi19/perception/setup.py`
 ```py
 ## ! DO NOT MANUALLY INVOKE THIS setup.py, USE CATKIN INSTEAD
 
@@ -192,18 +192,15 @@ To actually read the poses of the AR tags, you can subscribe to the `ar_pose_mar
 rostopic echo /ar_pose_marker
 ```
 
-# Reaching for a hallucinated marker
-As the last step of this lab, let's program the robot to reach for one of the markers in simulation.
+# Looking at a hallucinated marker
+As the last step of this lab, let's program the robot to look at one of the markers in simulation.
 
-Create a demo called `hallucinated_reach.py` in which the robot reaches the AR marker locations and reaches for one of them.
+Create a demo called `hallucinated_lookat.py` in which the robot reaches the AR marker locations and reaches for one of them.
 
 Hints:
 - Run `rostopic echo /ar_pose_marker` to get a sample of the data. Pay close attention to the headers and frame_ids.
-- arm.move_to_pose commands a position for the `wrist_roll_link`, not the `gripper_link`. Therefore, the wrist should move over one of the markers. It's okay for your gripper to collide with the scene in this lab because we are just demonstrating the functionality of the system. It will be up to you to put together a working system for your projects :).
-- Be sure to run MoveIt before running this code
-- Raise the torso to full height before starting
-- It is normal for some markers to not be found. If none of them are found (or none of them are reachable), try setting up your tags differently and recording more point clouds.
-- Note that the markers have arbitrary orientations that are usually not suitable for the gripper to be in. When reaching for the marker, you should aim to send the gripper to the marker's position, but not with the same orientation as the marker. You can use the identity orientation for the gripper.
+- Make sure you understand which frame `head.look_at` uses, and transform accordingly.
+- It is normal for some markers to not be found. If none of them are found, try setting up your tags differently and recording more point clouds.
 
 ```py
 #! /usr/bin/env python
@@ -233,21 +230,18 @@ def main():
 
     start = PoseStamped()
     start.header.frame_id = 'base_link'
-    start.pose.position.x = 0.5
-    start.pose.position.y = 0.5
-    start.pose.position.z = 0.75
-    arm = robot_api.Arm()
-    arm.move_to_pose(start)
                                                                                
     reader = ArTagReader()
     sub = rospy.Subscriber(...) # Subscribe to AR tag poses, use reader.callback
     
     while len(reader.markers) == 0:
         rospy.sleep(0.1)
+
+    head = robot_api.Head(...)
     
     for marker in reader.markers:
         # TODO: get the pose to move to
-        error = arm.move_to_pose(???)
+        error = head.look_at(???)
         if error is None:
             rospy.loginfo('Moved to marker {}'.format(marker.id))
             return
