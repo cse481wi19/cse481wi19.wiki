@@ -1,3 +1,5 @@
+**Note: To hallucinate Point Clouds, you'll need to complete Lab 27. Please do so on either Fetch or Kuri!**
+
 In previous labs, you have programmed the robot to grasp an object, but you had to supply the location of the object through an interface.
 Robot perception allows the robot to understand the environment, including the locations of objects, automatically.
 In this lab, we will use AR tags, which can be easily spotted and uniquely identified by the robot.
