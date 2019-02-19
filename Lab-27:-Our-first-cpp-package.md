@@ -1,6 +1,8 @@
 In this lab, you will create a new hybrid Python/C++ package named `perception`.
 We will start the perception package by writing a basic C++ program to save point clouds from the robot to a file.
 
+**Note for Kuri: The PointCloud topic name is just `/cloud`**
+
 # Create the package
 This is the same as creating any other package:
 ```
