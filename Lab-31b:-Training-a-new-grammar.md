@@ -18,7 +18,7 @@ To avoid running a JVM on the robot, we'll use [PocketSphinx](https://github.com
 
 We should be able to install PocketSphinx from a package manager
 
-   pip install pocketsphinx
+    pip install pocketsphinx
 
 ### Local build (optional)
 
