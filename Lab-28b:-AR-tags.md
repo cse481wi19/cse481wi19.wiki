@@ -172,7 +172,7 @@ roscp ar_track_alvar pr2_indiv.launch ~/catkin_ws/src/robot_api/launch/ar_deskto
 Edit the launch file and make the following changes:
 - The `marker_size` is 5.6 cm, not 4.4
 - Set `cam_image_topic` to `/upward_looking_camera/image_raw`.
-- Set `cam_info_topic` to `/upward_looking_camera/image_raw/camera_info`
+- Set `cam_info_topic` to `/upward_looking_camera/camera_info`
 - Change the `output_frame` to `base_link`.
 
 ## Look for AR tags
