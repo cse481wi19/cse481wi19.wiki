@@ -73,18 +73,17 @@ Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.
 - [[Lab 31b: Training a new grammar]] (Kuri)
 - [[Lab 32b: Dialog]] (Kuri)
 
-<!--
+## Week 8
+- This week you will do the CoMotion Makerspace tutorial in class. You can find meshes for the Fetch robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`) and for the Kuri robot in the [kuri_description]() package.
 
-## Week 7
-- [[Lab 34: Object recognition]]
-- CoMotion Makerspace tutorial
-- You can find meshes for the robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`).
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
 - [C++ crash course](https://github.com/cse481wi18/cse481wi18/wiki/Cpp-crash-course)
-- [[Tutorial: Controlling navigation speed]]
-- [[Tutorial: Simulating point cloud locations]]
-- [[Tutorial: MoveIt RViz plugin]]
-- [[Tutorial: Straight line arm motion]]
-- [[Tutorial: Robot sound and speech]]
--->
+- [[Tutorial: Object Recognition]] (Fetch)
+- [[Tutorial: Controlling navigation speed]] (Fetch)
+- [[Tutorial: Simulating point cloud locations]] (Fetch)
+- [[Tutorial: MoveIt RViz plugin]] (Fetch)
+- [[Tutorial: Straight line arm motion]] (Fetch)
+- [[Tutorial: Robot sound and speech]] (Fetch)
+
+
