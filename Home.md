@@ -74,7 +74,7 @@ Labs 27b-29b and Labs 30b-33b can be done semi-concurrently.
 - [[Lab 32b: Dialog]] (Kuri)
 
 ## Week 8
-- This week you will do the CoMotion Makerspace tutorial in class. You can find meshes for the Fetch robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`) and for the Kuri robot in the [kuri_description]() package.
+- This week you will do the CoMotion Makerspace tutorial in class. You can find meshes for the Fetch robot in the [fetch_description](https://github.com/fetchrobotics/fetch_ros/tree/indigo-devel/fetch_description) package (`roscd fetch_description`) and for the Kuri robot in the [gizmo_description](https://github.com/cse481wi19/cse481wi19/tree/indigo-devel/gizmo_description) package.
 
 ## Bonus tutorials
 Please let the course staff know if there's a tutorial you'd like to see!
